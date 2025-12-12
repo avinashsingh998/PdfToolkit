@@ -1,1 +1,259 @@
 /* You can add global styles to this file, and also import other style files */
+/* 🌟 Global Stylish Wrapper for All Tools */
+.tool-wrapper {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 750px;
+  margin: 40px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border: 1px solid #eaeaea;
+  transition: all 0.3s ease;
+}
+
+.tool-wrapper:hover {
+  box-shadow: 0 14px 32px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.tool-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* File Upload Box */
+.file-drop-zone {
+  border: 2px dashed #b8b8ff;
+  padding: 40px 20px;
+  text-align: center;
+  color: #666;
+  background: #f9f9ff;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 16px;
+}
+
+.file-drop-zone.dragover {
+  border-color: #4a4aff;
+  background: #eef0ff;
+  color: #333;
+}
+
+/* Buttons */
+.action-btn {
+  background: linear-gradient(135deg, #5b5bff, #7d7dff);
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  display: block;
+  width: 100%;
+  transition: 0.25s;
+}
+
+.action-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* Result Preview Section */
+.preview-box {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  background: #fafafa;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Global input fields */
+input[type="number"],
+select,
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #d0d0d0;
+  font-size: 15px;
+  background: #fff;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #5b5bff;
+  outline: none;
+}
+
+/* Layout helpers */
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.vertical-space {
+  margin-top: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .tool-wrapper {
+    padding: 20px;
+  }
+
+  .tool-title {
+    font-size: 22px;
+  }
+
+  .action-btn {
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+}
+/* Global Common Design File (styles.css) */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #1f2937;
+  padding: 0;
+}
+
+/* Global container for each tool page */
+.tool-wrapper {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.tool-wrapper h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* File input styling */
+.file-box {
+  margin: 15px 0 25px 0;
+  padding: 20px;
+  border: 2px dashed #9ca3af;
+  border-radius: 12px;
+  text-align: center;
+  background: #f9fafb;
+  transition: 0.3s;
+}
+
+.file-box:hover {
+  border-color: #2563eb;
+  background: #f3f4f6;
+}
+
+.file-box input {
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn-primary {
+  padding: 10px 20px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+/* Image preview blocks */
+.preview-img {
+  width: 180px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.preview-block {
+  margin-top: 15px;
+}
+
+/* Input boxes (password, text) */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-top: 12px;
+  margin-bottom: 18px;
+  font-size: 15px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Spacing utilities */
+.mt-20 { margin-top: 20px; }
+.mt-30 { margin-top: 30px; }
+
+/* Flex center utility */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Download section */
+.download-box {
+  padding: 20px;
+  background: #e0f2fe;
+  border: 1px solid #7dd3fc;
+  border-radius: 12px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.download-box button {
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tool-wrapper {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .preview-img {
+    width: 140px;
+  }
+}
